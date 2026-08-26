@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Dhruv Shukla
 
-<!--
-**dhruvshukla4518/dhruvshukla4518** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. Data Science Student  
+💻 Data Science | Machine Learning | Computer Vision | Python  
+🔬 Interested in applying AI and Data Science to real-world problems  
+📊 Passionate about data analysis, machine learning, and intelligent systems  
+👨‍🏫 Physics Educator with an interest in making technical concepts easier to understand  
 
-Here are some ideas to get you started:
+I enjoy building practical projects, experimenting with AI/ML technologies,
+and continuously improving my programming and problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 My goal is to become a strong Data Scientist and AI/ML Developer while
+building meaningful projects that solve real-world problems.
